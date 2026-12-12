@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Lounes</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+<h1>Lounes<span>.</span></h1>
+
+<nav>
+    <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#profil">Mon profil</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Réalisations</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+    </header>
+
+    <main>
+      <section id="accueil">
+
+    <div class="presentation">
+
+        <p class="slogan">Construire aujourd'hui, programmer demain.</p>
+
+        <h2>Lounes</h2>
+
+        <h3>Étudiant en programmation informatique</h3>
+
+        <p>
+            Issu du domaine de la construction et de la rénovation,
+            je développe aujourd'hui mes compétences en programmation
+            et en technologies numériques.
+        </p>
+
+        <p>
+            Retrouvez ici mon parcours, mes acquis et mes réalisations.
+        </p>
+
+        <a href="#projets" class="bouton">
+            Explorer mes réalisations
+        </a>
+
+    </div>
+
+    <img src="assets/photo.jpg"
+         alt="Portrait de Lounes"
+         class="photo-profil">
+
+</section>
+<section id="profil">
+
+    <h2>Mon profil</h2>
+
+    <p class="introduction">
+        Étudiant en programmation informatique au collège La Cité
+        à Ottawa, je combine mon expérience professionnelle
+        avec ma formation dans le domaine numérique.
+    </p>
+
+    <div class="parcours">
+
+        <article class="bloc-parcours">
+
+            <span class="numero">01</span>
+
+            <h3>Construction et rénovation</h3>
+
+            <p>
+                Une expérience de terrain qui m'a permis
+                de développer ma précision, mon autonomie
+                et mon sens de l'organisation.
+            </p>
+
+        </article>
+
+        <article class="bloc-parcours">
+
+            <span class="numero">02</span>
+
+            <h3>Programmation informatique</h3>
+
+            <p>
+                Une formation axée sur le développement,
+                la logique informatique et la résolution
+                de problèmes techniques.
+            </p>
+
+        </article>
+
+    </div>
+
+    <p class="objectif">
+        Deux domaines différents, une même approche :
+        analyser, concevoir et trouver des solutions efficaces.
+    </p>
+
+</section>
+<section id="competences">
+
+    <p class="reference">RÉPERTOIRE TECHNIQUE / 2026</p>
+
+    <h2>Mon savoir-faire.</h2>
+
+    <p class="introduction">
+        Les outils que j'utilise.
+        Les connaissances que je développe.
+    </p>
+
+    <div class="repertoire">
+
+        <article class="ligne-competences">
+
+            <span class="indice">01</span>
+
+            <div>
+                <h3>Développement logiciel</h3>
+                <p>Java · C# · Kotlin</p>
+            </div>
+
+        </article>
+
+        <article class="ligne-competences">
+
+            <span class="indice">02</span>
+
+            <div>
+                <h3>Développement Web</h3>
+                <p>HTML · CSS</p>
+            </div>
+
+        </article>
+
+        <article class="ligne-competences">
+
+            <span class="indice">03</span>
+
+            <div>
+                <h3>Gestion des données</h3>
+                <p>SQL · SQL Server</p>
+            </div>
+
+        </article>
+
+        <article class="ligne-competences">
+
+            <span class="indice">04</span>
+
+            <div>
+                <h3>Systèmes et outils</h3>
+                <p>
+                    Linux · Git · GitHub · Visual Studio Code
+                    · Android Studio
+                </p>
+            </div>
+
+        </article>
+
+        <article class="ligne-competences">
+
+            <span class="indice">05</span>
+
+            <div>
+                <h3>Savoir-faire professionnel</h3>
+                <p>
+                    Autonomie · Rigueur · Organisation
+                    · Travail en équipe · Adaptabilité
+                    · Résolution de problèmes
+                </p>
+            </div>
+
+        </article>
+
+    </div>
+
+    <div class="chiffres-competences">
+
+        <div>
+            <strong>18</strong>
+            <p>Compétences</p>
+        </div>
+
+        <div>
+            <strong>05</strong>
+            <p>Domaines</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projets">
+
+    <p class="reference">DOSSIER TECHNIQUE / 04 RÉALISATIONS</p>
+
+    <h2>De la théorie à la pratique.</h2>
+
+    <p class="introduction">
+        Une sélection de travaux réalisés durant ma formation.
+    </p>
+
+    <div class="filtres-projets">
+
+        <button type="button" class="filtre actif" data-filtre="tous">
+            Tous
+        </button>
+
+        <button type="button" class="filtre" data-filtre="developpement">
+            Développement
+        </button>
+
+        <button type="button" class="filtre" data-filtre="donnees">
+            Données
+        </button>
+
+        <button type="button" class="filtre" data-filtre="outils">
+            Outils
+        </button>
+
+        <button type="button" class="filtre" data-filtre="systemes">
+            Systèmes
+        </button>
+
+    </div>
+
+    <div class="dossier-projets">
+
+        <article class="fiche-projet" data-type="developpement">
+
+            <div class="numero-projet">01</div>
+
+            <div class="contenu-projet">
+
+                <p class="type-projet">Développement</p>
+
+                <h3>Développement d'une application mobile</h3>
+
+                <p>
+                    Création d'une application Android permettant
+                    de gérer une liste d'étudiants.
+                </p>
+
+                <p class="technologies">Kotlin / Android Studio</p>
+
+            </div>
+
+        </article>
+
+        <article class="fiche-projet" data-type="donnees">
+
+            <div class="numero-projet">02</div>
+
+            <div class="contenu-projet">
+
+                <p class="type-projet">Données</p>
+
+                <h3>Conception d'une base de données</h3>
+
+                <p>
+                    Création de tables relationnelles,
+                    manipulation et exploitation des données.
+                </p>
+
+                <p class="technologies">SQL Server</p>
+
+            </div>
+
+        </article>
+
+        <article class="fiche-projet" data-type="outils">
+
+            <div class="numero-projet">03</div>
+
+            <div class="contenu-projet">
+
+                <p class="type-projet">Outils</p>
+
+                <h3>Gestion des versions du code</h3>
+
+                <p>
+                    Suivi des modifications, création de commits
+                    et gestion de dépôts distants.
+                </p>
+
+                <p class="technologies">Git / GitHub</p>
+
+            </div>
+
+        </article>
+
+        <article class="fiche-projet" data-type="systemes">
+
+            <div class="numero-projet">04</div>
+
+            <div class="contenu-projet">
+
+                <p class="type-projet">Systèmes</p>
+
+                <h3>Administration d'un environnement Linux</h3>
+
+                <p>
+                    Utilisation des commandes système et gestion
+                    des fichiers, des utilisateurs et des permissions.
+                </p>
+
+                <p class="technologies">Linux / Bash</p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <p id="compteur-projets">4 réalisations affichées</p>
+
+</section>
+<section id="contact">
+
+    <p class="reference">PRISE DE CONTACT</p>
+
+    <h2>Échangeons.</h2>
+
+    <div class="espace-contact">
+
+        <div class="coordonnees">
+
+            <h3>Restons en contact</h3>
+
+            <p>
+                Une question sur mon parcours ou mes réalisations ?
+                N'hésitez pas à me contacter.
+            </p>
+
+            <p>Courriel</p>
+
+            <a href="mailto:lounesbelhadji@gmail.com">
+                lounesbelhadji@gmail.com
+            </a>
+
+            <p>Localisation</p>
+            <p>Canada</p>
+
+        </div>
+
+        <form id="formulaire-contact" novalidate>
+
+            <label for="nom">Votre nom</label>
+            <input type="text" id="nom" name="nom"
+                   placeholder="Nom complet" required>
+
+            <label for="courriel">Votre courriel</label>
+            <input type="email" id="courriel" name="courriel"
+                   placeholder="exemple@email.com" required>
+
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" rows="5"
+                      placeholder="Écrivez votre message..."
+                      required></textarea>
+
+            <button type="submit">Transmettre le message →</button>
+
+            <p id="statut-message" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+</section>
+    </main>
+
+    <footer>
+      <footer>
+
+    <div class="pied-page">
+
+        <div>
+            <h3>Lounes<span>.</span></h3>
+            <p>Portfolio étudiant | Programmation informatique</p>
+            <p>© 2026 Lounes. Tous droits réservés.</p>
+        </div>
+
+        <a href="#accueil" class="retour-haut">
+            Retour en haut ↑
+        </a>
+
+    </div>
+
+</footer>
+
+    </footer>
+
+</body>
+</html>

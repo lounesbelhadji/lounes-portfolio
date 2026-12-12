@@ -1,0 +1,688 @@
+/* ========================================
+   1. STYLE GENERAL
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0B1120;
+    color: #FFFFFF;
+    line-height: 1.6;
+}
+
+section {
+    padding: 70px 8%;
+}
+
+h1, h2, h3 {
+    color: #FFFFFF;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea {
+    font-family: Arial, sans-serif;
+}
+
+.reference {
+    color: #FFFFFF;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.introduction {
+    color: #FFFFFF;
+    max-width: 850px;
+}
+
+
+/* ========================================
+   2. MENU DE NAVIGATION
+======================================== */
+
+header {
+    background-color: #080D18;
+    border-bottom: 2px solid #D4AF37;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 28px;
+}
+
+header h1 span {
+    color: #FFFFFF;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: bold;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a:focus {
+    border-bottom-color: #D4AF37;
+}
+
+
+/* ========================================
+   3. ACCUEIL ET IMAGE DE COUVERTURE
+======================================== */
+
+#accueil {
+    min-height: 650px;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(8, 13, 24, 0.85),
+            rgba(8, 13, 24, 0.40)
+        ),
+        url("../assets/couverture.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    border-bottom: 1px solid #D4AF37;
+}
+
+.presentation {
+    max-width: 650px;
+    flex: 1;
+}
+
+.slogan {
+    color: #FFFFFF;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+#accueil h2 {
+    font-size: 65px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin: 15px 0;
+}
+
+#accueil h3 {
+    color: #FFFFFF;
+    font-size: 25px;
+}
+
+#accueil p {
+    color: #FFFFFF;
+    max-width: 600px;
+}
+
+.photo-profil {
+    width: 260px;
+    height: 330px;
+    object-fit: cover;
+    border: 2px solid #D4AF37;
+    border-radius: 5px;
+    box-shadow: 12px 12px 0 rgba(212, 175, 55, 0.25);
+}
+
+.bouton {
+    display: inline-block;
+    background-color: #14213D;
+    color: #FFFFFF;
+    padding: 15px 25px;
+    margin-top: 20px;
+    font-weight: bold;
+    border: 2px solid #D4AF37;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.bouton:hover,
+.bouton:focus {
+    background-color: #243552;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+
+/* ========================================
+   4. MON PROFIL
+======================================== */
+
+#profil {
+    background-color: #0B1120;
+    border-bottom: 1px solid #34425A;
+}
+
+#profil h2 {
+    margin-bottom: 20px;
+}
+
+.parcours {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.bloc-parcours {
+    background-color: #14213D;
+    padding: 35px;
+    border-left: 4px solid #D4AF37;
+    transition: 0.3s;
+}
+
+.numero {
+    font-size: 48px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.bloc-parcours h3 {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.bloc-parcours p {
+    color: #FFFFFF;
+}
+
+.bloc-parcours:hover {
+    background-color: #1C2D4A;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.15);
+}
+
+.objectif {
+    margin-top: 35px;
+    padding: 20px;
+    border: 1px solid #D4AF37;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 18px;
+}
+
+
+/* ========================================
+   5. REPERTOIRE DES COMPETENCES
+======================================== */
+
+#competences {
+    background-color: #101C30;
+    border-bottom: 1px solid #34425A;
+}
+
+.repertoire {
+    margin-top: 40px;
+}
+
+.ligne-competences {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 25px 20px;
+    border-top: 1px solid #41506A;
+    transition: 0.3s;
+}
+
+.ligne-competences:last-child {
+    border-bottom: 1px solid #41506A;
+}
+
+.ligne-competences:hover {
+    background-color: #1C2D4A;
+    border-left: 4px solid #D4AF37;
+}
+
+.indice {
+    color: #FFFFFF;
+    font-size: 40px;
+    font-weight: bold;
+    min-width: 65px;
+}
+
+.ligne-competences h3 {
+    color: #FFFFFF;
+    margin: 0 0 8px;
+    font-size: 23px;
+}
+
+.ligne-competences p {
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.chiffres-competences {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.chiffres-competences strong {
+    font-size: 45px;
+    color: #FFFFFF;
+}
+
+.chiffres-competences p {
+    color: #FFFFFF;
+    margin: 0;
+}
+
+
+/* ========================================
+   6. REALISATIONS
+======================================== */
+
+#projets {
+    background-color: #0B1120;
+    border-bottom: 1px solid #34425A;
+}
+
+.filtres-projets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.filtre {
+    background-color: #14213D;
+    color: #FFFFFF;
+    border: 1px solid #D4AF37;
+    padding: 12px 20px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filtre:hover,
+.filtre:focus,
+.filtre.actif {
+    background-color: #34476A;
+    color: #FFFFFF;
+    box-shadow: inset 0 -3px 0 #D4AF37;
+}
+
+.dossier-projets {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fiche-projet {
+    display: flex;
+    background-color: #14213D;
+    border: 1px solid #34425A;
+    transition: 0.3s;
+}
+
+.fiche-projet:hover {
+    border-color: #D4AF37;
+    transform: translateX(5px);
+}
+
+.numero-projet {
+    background-color: #080D18;
+    border-right: 2px solid #D4AF37;
+    color: #FFFFFF;
+    min-width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.contenu-projet {
+    padding: 25px;
+    flex: 1;
+    min-width: 0;
+}
+
+.type-projet {
+    color: #FFFFFF;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 0;
+}
+
+.contenu-projet h3 {
+    margin: 10px 0;
+}
+
+.contenu-projet p {
+    color: #FFFFFF;
+}
+
+.technologies {
+    border-top: 1px solid #34425A;
+    padding-top: 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#compteur-projets {
+    color: #FFFFFF;
+    text-align: right;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   7. CONTACT
+======================================== */
+
+#contact {
+    background-color: #101C30;
+}
+
+.espace-contact {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+    margin-top: 35px;
+}
+
+.coordonnees {
+    padding: 20px 0;
+}
+
+.coordonnees p {
+    color: #FFFFFF;
+}
+
+.coordonnees a {
+    display: inline-block;
+    color: #FFFFFF;
+    border-bottom: 1px solid #D4AF37;
+    padding-bottom: 4px;
+    overflow-wrap: anywhere;
+}
+
+.coordonnees a:hover,
+.coordonnees a:focus {
+    border-bottom-width: 3px;
+}
+
+#formulaire-contact {
+    background-color: #14213D;
+    padding: 35px;
+    border: 1px solid #34425A;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#formulaire-contact label {
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+#formulaire-contact input,
+#formulaire-contact textarea {
+    background-color: #0B1120;
+    color: #FFFFFF;
+    border: 1px solid #48546A;
+    padding: 14px;
+    font-size: 16px;
+    width: 100%;
+    border-radius: 4px;
+}
+
+#formulaire-contact input::placeholder,
+#formulaire-contact textarea::placeholder {
+    color: #FFFFFF;
+    opacity: 0.7;
+}
+
+#formulaire-contact input:focus,
+#formulaire-contact textarea:focus {
+    outline: 2px solid #D4AF37;
+}
+
+#formulaire-contact textarea {
+    resize: vertical;
+}
+
+#formulaire-contact button {
+    background-color: #0B1120;
+    color: #FFFFFF;
+    border: 2px solid #D4AF37;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#formulaire-contact button:hover,
+#formulaire-contact button:focus {
+    background-color: #34476A;
+}
+
+#statut-message {
+    color: #FFFFFF;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* ========================================
+   8. PIED DE PAGE
+======================================== */
+
+footer {
+    background-color: #080D18;
+    border-top: 1px solid #D4AF37;
+    padding: 35px 8%;
+}
+
+.pied-page {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.pied-page h3 {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin: 0;
+    color: #FFFFFF;
+}
+
+.pied-page p {
+    color: #FFFFFF;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.retour-haut {
+    color: #FFFFFF;
+    border: 1px solid #D4AF37;
+    padding: 12px 18px;
+    transition: 0.3s;
+}
+
+.retour-haut:hover,
+.retour-haut:focus {
+    background-color: #14213D;
+}
+
+
+/* ========================================
+   9. ADAPTATION AUX TABLETTES ET TELEPHONES
+======================================== */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    #accueil {
+        flex-direction: column;
+        text-align: center;
+        min-height: auto;
+        gap: 35px;
+    }
+
+    #accueil h2 {
+        font-size: 45px;
+    }
+
+    #accueil h3 {
+        font-size: 21px;
+    }
+
+    .photo-profil {
+        width: 200px;
+        height: 260px;
+    }
+
+    .parcours {
+        grid-template-columns: 1fr;
+    }
+
+    .bloc-parcours {
+        padding: 25px;
+    }
+
+    .ligne-competences {
+        gap: 20px;
+        padding: 20px 10px;
+    }
+
+    .indice {
+        font-size: 30px;
+        min-width: 45px;
+    }
+
+    .chiffres-competences {
+        gap: 40px;
+    }
+
+    .numero-projet {
+        min-width: 60px;
+        font-size: 28px;
+    }
+
+    .contenu-projet {
+        padding: 20px;
+    }
+
+    .espace-contact {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #formulaire-contact {
+        padding: 20px;
+    }
+
+    .pied-page {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    #accueil h2 {
+        font-size: 35px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    .ligne-competences h3 {
+        font-size: 19px;
+    }
+
+    .filtre {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .numero-projet {
+        min-width: 45px;
+        font-size: 22px;
+    }
+
+    .contenu-projet {
+        padding: 15px;
+    }
+}
